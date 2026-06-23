@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&fa
+mily=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- ── Navigation ── -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-brand">aratda 6720210103</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#course">Course</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#car">Car</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <!-- ── Hero ── -->
+    <section class="hero" id="home">
+        <div class="hero__overlay"></div>
+        <div class="hero__content">
+            <p class="hero__greeting">สวัสดี! ฉันชื่อ</p>
+            <h1 class="hero__name">อารัตฎา ปิระซอ</h1>
+            <p class="hero__role">Computer Science Student | Web Developer</p>
+            <div class="hero__actions">
+                <a href="#projects" class="btn btn--primary">View My Work</a>
+                <a href="#contact" class="btn btn--outline">Contact Me</a>
+            </div>
+        </div>
+    </section>
+    <!-- ── About Me ── -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section__title">About Me</h2>
+            <div class="about__grid">
+                <div class="about__img">
+                    <div class="avatar-placeholder">Are</div>
+                </div>
+                <div class="about__text">
+                    <h3>นิสิตชั้นปีที่3 สาขาวิทยาการคอมพิวเตอร์</h3>
+                    <p>สวัสดีค่ะ ดิฉันชื่ออารัตฎา ปิระซอ กำลังศึกษาสาขาวิทยาการคอมพิวเตอร์ มีความสนใจด้านการพัฒนาเว็บไซต์และเทคโนโลยี เป้าหมายคือพัฒนาทักษะการเขียนโปรแกรมและนำความรู้ไปประยุกต์ใช้ในการทำงานในอนาคต
+</p>
+                    <p>รายวิชาโปรด: Web Application Development | ชอบสร้างสิ่งใหม่ๆ ด้วย Code</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ── Course ── -->
+    <section class="section section--alt" id="course">
+        <div class="container">
+            <h2 class="section__title">Courses</h2>
+            <div class="course__grid">
+                <div class="course-card">
+                    <div class="coursecard__code">0004272</div>
+                    <div class="course-card__name">	ผู้ประกอบการรุ่นใหม่สร้างรายได้จากฟาร์ม</div>
+                </div>
+                <div class="course-card">
+                    <div class="coursecard__code">0214311</div>
+                    <div class="course-card__name">ชุดวิชาการตรวจสอบและการประกันคุณภาพซอฟต์แวร์</div>
+                </div>
+                <div class="course-card">
+                    <div class="coursecard__code">0214321</div>
+                    <div class="course-card__name">ชุดวิชาการออกแบบและพัฒนาเว็บแอปพลิเคชัน</div>
+                </div>
+                <div class="course-card">
+                    <div class="coursecard__code">0214333</div>
+                    <div class="course-card__name">	เทคโนโลยีพาณิชย์อิเล็กทรอนิกส์</div>
+                </div>
+                <div class="course-card">
+                    <div class="coursecard__code">0214372</div>
+                    <div class="course-card__name">	การออกแบบสถาปัตยกรรมของอินเทอร์เน็ตของสรรพสิ่ง</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ── Skills ── -->
+    <section class="section" id="skills">
+        <div class="container">
+            <h2 class="section__title">Skills</h2>
+            <div class="skills__group">
+                <h3>Frontend</h3>
+                <div class="skills__badges">
+                    <span class="badge badge--blue">HTML5</span>
+                    <span class="badge badge--blue">CSS3</span>
+                    <span class="badge badge--blue">JavaScript</span>
+                    <span class="badge badge--blue">React</span>
+                    <span class="badge badge--blue">Tailwind CSS</span>
+                     <span class="badge badge--blue">Frameworks/Libraries</span>
+                </div>
+            </div>
+            <div class="skills__group">
+                <h3>Backend & Tools</h3>
+                <div class="skills__badges">
+                    <span class="badge badge--purple">Node.js</span>
+                    <span class="badge badge--purple">Next.js</span>
+                    <span class="badge badge--purple">PostgreSQL</span>
+                    <span class="badge badge--purple">Git</span>
+                    <span class="badge badge--purple">VS Code</span>
+                    <span class="badge badge--purple">PHP</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ── Projects ── -->
+    <section class="section section--alt" id="projects">
+        <div class="container">
+            <h2 class="section__title">Projects</h2>
+            <div class="projects__grid">
+                <div class="project-card">
+                    <div class="project-card__img project-card__img--1"></div>
+                    <div class="project-card__body">
+                        <h3>Profile Card</h3>
+                        <p>การ์ดแนะนำข้อมูลส่วนตัวด้วย HTML และ CSS</p>
+                        <div class="projectcard__tags"><span>HTML</span><span>CSS</span></div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-card__img project-card__img--2"></div>
+                    <div class="project-card__body">
+                        <h3>Personal Website</h3>
+                        <p>เว็บส่วนตัว Single Page พร้อม CSS Animation</p>
+                        <div class="projectcard__tags"><span>HTML</span><span>CSS</span><span>Flexbox</span></div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-card__img project-card__img--3"></div>
+                    <div class="project-card__body">
+                        <h3>My Favorite Cars</h3>
+                        <p>เว็บไซต์แสดงรถยนต์คันโปรดพร้อมข้อมูลเบื้องต้น</p>
+                        <div class="project-card__tags"><span>Your Tech</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ── Contact ── -->
+    <!-- ── Car ── -->
+<section class="section section--alt" id="car">
+    <div class="container">
+        <h2 class="section__title">My Favorite Cars</h2>
+
+        <div class="projects__grid">
+
+            <div class="project-card">
+                <div class="project-card__body">
+                    <h3>Toyota GR Supra</h3>
+                    <p>
+                        รถสปอร์ตสมรรถนะสูง ดีไซน์โฉบเฉี่ยว
+                        ขับสนุกและมีเอกลักษณ์
+                    </p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-card__body">
+                    <h3>Nissan GT-R</h3>
+                    <p>
+                        รถสปอร์ตชื่อดังของญี่ปุ่น
+                        มีพลังเครื่องยนต์สูงและเทคโนโลยีทันสมัย
+                    </p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-card__body">
+                    <h3>Kawasaki Ninja H2</h3>
+                    <p>
+                        รถจักรยานยนต์ซูเปอร์ชาร์จ
+                        โดดเด่นด้านความเร็วและดีไซน์
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+    <section class="section" id="contact">
+        <div class="container">
+            <h2 class="section__title">Contact Me</h2>
+            <div class="contact__layout">
+                <div class="contact__info">
+                    <p>📧 <a href="mailto:your@email.com">aratdapirasor@email.com</a></p>
+                    <p>🔗 <a href="https://github.com/username" target="_blank">github.com/aratdapirasor</a></p>
+                    <p>📍 มหาวิทยาลัยทักษิณวิทยาเขตพัทลุง</p>
+                </div>
+                <form class="contact__form">
+                    <input type="text" placeholder="ชื่อของคุณ" class="form-input">
+                    <input type="email" placeholder="อีเมล" class="form-input">
+                    <textarea placeholder="ข้อความ" rows="4" class="form-input"></textarea>
+                    <button type="submit" class="btn btn--primary">ส่งข้อความ</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <!-- ── Footer ── -->
+    <footer class="footer">
+        <p>&copy; 2569 ชื่อ-สกุลของคุณ | Built with HTML & CSS</p>
+    </footer>
+</body>
+
+</html>
